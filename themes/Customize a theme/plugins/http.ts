@@ -16,7 +16,11 @@ export default defineNuxtPlugin(async (nuxtApp) => {
     try {
       const { clientId, clientSecret } = config;
       if (!clientId || !clientSecret) {
-        throw new Error('Invalid token configuration');
+        throw new Error(
+          'Missing store credentials: set the STOREINO_CLIENT_ID and ' +
+            'STOREINO_CLIENT_SECRET environment variables, or add them to ' +
+            'config/local.json (git-ignored).'
+        );
       }
 
       const response = await axios.post(

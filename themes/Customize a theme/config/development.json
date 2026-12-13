@@ -1,7 +1,7 @@
 {
   "env": "development",
   "token": {
-    "clientId": "6745a58468d90af70123d320-marketmall.storeino.world",
-    "clientSecret": "dHnVzrS9WfXUh3gGZKkj2Kcq"
+    "clientId": "",
+    "clientSecret": ""
   }
 }

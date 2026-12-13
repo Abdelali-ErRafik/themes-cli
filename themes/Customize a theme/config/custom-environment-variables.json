@@ -1,0 +1,6 @@
+{
+  "token": {
+    "clientId": "STOREINO_CLIENT_ID",
+    "clientSecret": "STOREINO_CLIENT_SECRET"
+  }
+}

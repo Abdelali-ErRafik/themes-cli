@@ -13,8 +13,9 @@ const createDirectoryContents = (templatePath, newProjectPath) => {
     if (stats.isFile()) {
       const contents = fs.readFileSync(origFilePath, 'utf8');
 
-      // Rename
-      if (file === '.npmignore') file = '.gitignore';
+      // npm never packs `.gitignore`, so templates ship it as `_gitignore`
+      // (or `.npmignore`) and it is renamed here.
+      if (file === '.npmignore' || file === '_gitignore') file = '.gitignore';
 
       const writePath = `${CURR_DIR}/${newProjectPath}/${file}`;
       fs.writeFileSync(writePath, contents, 'utf8');

@@ -38,6 +38,12 @@ inquirer.prompt(QUESTIONS).then(answers => {
   createDirectoryContents(themePath, themeName);
 
   console.log(
+    "\nFirst, give the theme your own store credentials (never commit them):\n\n" +
+    "\tset the STOREINO_CLIENT_ID and STOREINO_CLIENT_SECRET environment variables,\n" +
+    "\tor create config/local.json (git-ignored):\n\n" +
+    chalk.blue(
+      '\t{ "token": { "clientId": "...", "clientSecret": "..." } }\n'
+    )+
     "\nTo get started:\n\n" +
     chalk.blue(
       "\tcd "+ themeName +"\n\tnpm install\n\tnpm run dev\n"
