@@ -15,23 +15,23 @@
     "test:ui": "vitest --ui"
   },
   "overrides": {
-    "vue": "latest"
+    "vue": "^3.5.13"
   },
   "dependencies": {
     "@nuxt/icon": "^1.8.2",
-    "@nuxt/image": "^1.8.1",
-    "@nuxtjs/axios": "^5.13.6",
+    "@nuxt/image": "^2.2.1",
     "@nuxtjs/google-fonts": "^3.2.0",
     "@pinia/nuxt": "^0.7.0",
     "@sentry/nuxt": "^8.47.0",
     "@vue/compat": "^3.5.13",
+    "axios": "^1.22.0",
     "config": "^3.3.12",
     "estree-walker": "^0.6.1",
     "express": "^4.21.1",
     "nuxt": "^3.14.159",
     "nuxt-swiper": "^2.0.0",
-    "vue": "latest",
-    "vue-router": "latest"
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
   },
   "devDependencies": {
     "@iconify-json/solar": "^1.2.2",
@@ -40,7 +40,7 @@
     "@types/config": "^3.3.5",
     "@types/express": "^5.0.0",
     "@typescript-eslint/eslint-plugin": "^8.18.2",
-    "@vitest/ui": "^2.1.5",
+    "@vitest/ui": "^4.1.12",
     "@vue/test-utils": "^2.4.6",
     "autoprefixer": "^10.4.20",
     "eslint": "^8.57.1",
@@ -52,6 +52,6 @@
     "prettier": "^3.3.3",
     "sass-embedded": "^1.81.0",
     "tailwindcss": "^3.4.15",
-    "vitest": "^2.1.5"
+    "vitest": "^4.1.12"
   }
 }
